@@ -62,7 +62,7 @@ Write instructions that go along with every chat, and see what Carelto has learn
 
 ### And also
 
-- **Web search**, with a free key from [tavily.com](https://tavily.com), and reading web pages
+- **Web search** through your provider if it has one, or with a free key from [tavily.com](https://tavily.com) for every model
 - **Every change as a diff**, with the files next to the chat
 - **Sections** to sort your chats, and a search through all of them
 - **Authenticator codes** that you can let Carelto use for a login
