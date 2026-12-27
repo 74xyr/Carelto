@@ -30,7 +30,7 @@ Carelto comes with more than 40 models, among them the newest from Anthropic, Op
 
 <img src=".github/images/models.webp" width="100%" alt="The model menu with Carelto Auto on top, and the context, prices and input types of one of the models">
 
-New accounts start with €1.50 for Carelto Auto and GPT-6 Luna, as long as the free budget of the month lasts. A plan from €10 a month, or credits from €5, opens all the others. For now you buy both on our [Discord server](https://discord.gg/mvrqdMVARg).
+New accounts start with €0.50 for Carelto Auto and GPT-6 Luna, as long as the free budget of the month lasts. A plan from €10 a month, or credits from €5, opens all the others. For now you buy both on our [Discord server](https://discord.gg/mvrqdMVARg).
 
 ### Or bring your own
 
@@ -50,9 +50,17 @@ Before Carelto reads your project, changes a file or runs a command, you see exa
 
 <img src=".github/images/permission.webp" width="100%" alt="Carelto asks for permission to change a file and shows the lines that will be different">
 
+### A console below the chat
+
+Open your own PowerShell in the folder of the project, with several tabs if you need them. When Carelto runs a command, its own tab shows live what the command prints.
+
+<img src=".github/images/console.webp" width="100%" alt="Carelto has run the tests of a project. The chat with its steps is on the left, the console with the results of the tests on the right">
+
 ### Your project beside the chat
 
 The files of your project are on the right. Open one to read it, create, rename and move files, or throw them away into the recycle bin. A green dot shows what Carelto has changed.
+
+Everything has its place where you want it: hold the files, the browser or the console at the top and drag them above, below or to the right of the chat. Carelto remembers it.
 
 ### Auto, Plan and Build
 
